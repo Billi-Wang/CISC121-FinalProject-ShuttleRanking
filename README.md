@@ -39,6 +39,12 @@ Mitchell Hall and Union Street both had 36 people waiting, so either stop could 
 
 With just one stop, there’s nothing to split or compare. The app went straight to the final ranking and recommended that stop when it had 7 people waiting. When every stop had 0 people waiting, the app kept the stops in their original order and said no extra shuttle was needed.
 
+## DEMO Pictures
+This is a test demo run that I did where I recorded the screenshots, basically, Mitchell Hall and Union Street both have 36 people waiting. Mitchell Hall was entered first, so it gets the extra shuttle.
+
+![The two tied stops before the comparison](screenshots/comparison.png)
+![Mitchell Hall placed first](screenshots/placement.png)
+![Final shuttle ranking](screenshots/ranking.png)
 
 ## Steps to Run
 

@@ -1,0 +1,37 @@
+.gradio-container { max-width: 1040px !important; margin: auto; }
+.board, .board * { box-sizing: border-box; }
+.board {
+  --ink: #152b34; --teal: #006755;
+  background: #fff; color: var(--ink); padding: clamp(18px, 3vw, 32px);
+  border: 1px solid #b9c9c9; border-top: 5px solid var(--teal);
+  border-radius: 12px; font: 16px/1.45 Inter, Arial, sans-serif;
+}
+.board .counter { display: flex; align-items: center; justify-content: space-between;
+  color: var(--teal); font-weight: 700; font-size: 13px; letter-spacing: .08em; }
+.board .counter span { letter-spacing: 0; color: #415963; }
+.board h2 { color: var(--ink); margin: 14px 0 4px; font: 700 30px/1.2 Inter, Arial, sans-serif; }
+.board .note { color: #344e59; margin: 0; line-height: 1.5; }
+.board .empty { margin: 0; color: #536570; font-style: italic; }
+.board h3 { margin: 20px 0 6px; color: #415963; font: 700 14px/1.4 Inter, Arial, sans-serif; }
+.board .queue, .board .ranks { list-style: none; margin: 0; padding: 0; }
+.board .queue { display: flex; flex-wrap: wrap; gap: 7px; }
+.board .ticket { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0;
+  background: #f3f6f6; color: var(--ink); border: 1px solid #c7d3d3;
+  border-radius: 7px; padding: 8px 11px; overflow-wrap: anywhere; }
+.board .ticket b { font-variant-numeric: tabular-nums; }
+.board .ticket small { font-size: 11px; font-weight: bold; text-transform: uppercase; }
+.board .compare { background: #fff4d2; border-color: #bf8d22; color: #614200; }
+.board .placed { background: #dbf3e9; border-color: #338168; color: #064e41; }
+.board .ranks li { display: grid; grid-template-columns: 2em minmax(0,1fr) minmax(0,1fr) 6em;
+  align-items: center; gap: 12px; margin: 0; padding: 11px 0; border-bottom: 1px solid #dae3e2; }
+.board .ranks strong { overflow-wrap: anywhere; }
+.board .rank, .board .people { font-variant-numeric: tabular-nums; }
+.board .rank { font-weight: bold; color: var(--teal); }
+.board .track { height: 8px; border-radius: 8px; background: #edf2f1; overflow: hidden; }
+.board .track i { display: block; height: 100%; background: var(--teal); }
+.board .people { text-align: right; }
+.board.issue { border-top-color: #a54128; }
+@media (max-width: 540px) {
+  .board .ranks li { grid-template-columns: 1.6em minmax(0,1fr) 6em; gap: 6px; }
+  .board .track { display: none; }
+}

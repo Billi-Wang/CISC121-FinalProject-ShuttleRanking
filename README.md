@@ -30,11 +30,12 @@ flowchart TD
 ```
 
 
-### Why one character matters
+### Edge cases
 
-The line I would use to explain this project is if left_stop.crowd >= right_stop.crowd:. Changing it to > would still give me **36, 36, 24, 12**. But on the tie the condition would be false, the code would take the right stop, and **Union Street would get the shuttle**. A test that checked only the four numbers would pass both versions. That's why my tie test checks the **names in order**, and a separate test swaps the two tied input lines to see whether the recommendation changes.
+Mitchell Hall and Union Street both had 36 people waiting, so either stop could look like the right answer. I used `>=` in the merge so the stop entered first gets priority. Mitchell Hall ranked first in the original example. When the two stops switched places in the input, Union Street ranked first instead. The counts stayed the same, which is why the test checks the stop names too.
 
-There is a second detail I can check with **Previous**. On step 11 the merged list is empty. On step 12 it contains Mitchell Hall. I use `merged.copy()` when recording those steps because the working list keeps growing. Keeping a copy lets me revisit the empty list exactly as it looked before that move.
+With just one stop, there’s nothing to split or compare. The app went straight to the final ranking and recommended that stop when it had 7 people waiting. When every stop had 0 people waiting, the app kept the stops in their original order and said no extra shuttle was needed.
+
 
 ## Steps to Run
 
@@ -42,19 +43,18 @@ Use Python 3.12. In a terminal, open the folder that contains app.py
 
 **Windows**
 
-```powershell
+powershell
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 .\.venv\Scripts\python app.py
-```
+
 
 **macOS or Linux**
 
-```sh
+sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python app.py
-```
 
 Open http://127.0.0.1:7860. Enter one stop name, count per line and select **Start / apply changes**. Choose **Next** or **Previous** to follow the run, or **Final ranking** to jump ahead. After editing the text, start a new run to use the new counts.
 
@@ -62,7 +62,7 @@ Each run accepts 1–12 distinct stops. Use names of 1–40 characters without c
 
 ## Testing & Verification
 
-Run python -m unittest -v from the project folder. All 13 test methods passed. The tests use the Python standard library. One compares 240 repeatable, tie-heavy inputs against Python's stable sort as an independent check.
+In terms of testing, all 13 methods passed and the tests also used a standard python library. One compares 240 repeatable, tie-heavy inputs against Python's stable sort as an independent check.
 
 | Case | What I expect | Recorded result |
 | --- | --- | --- |
@@ -77,15 +77,15 @@ Run python -m unittest -v from the project folder. All 13 test methods passed. T
 
 ## Render Link
 
-Deployment pending. Replace this sentence with the live Render URL after publishing.
+https://cisc121-finalproject-shuttleranking.onrender.com/
 
-Put the extracted files and the `screenshots` folder at the root of a GitHub repository. On Render choose **New → Web Service**, connect the repo, select Python, and use `pip install -r requirements.txt` for the build command and `python app.py` for the start command. The included `.python-version` selects Python 3.12.
+Upload the extracted files and the screenshots folder to the top level of your GitHub repository. In Render, choose New → Web Service, connect your repository, and select Python. Set the build command to pip install -r requirements.txt and the start command to python app.py. The .python-version file sets Python to version 3.12.
 
-Before submitting, open the public URL and try **Next**, **Previous**, and **Final ranking**. Change a count to `-1`, apply the change, and confirm the error identifies the line. Correct it and start a fresh run. Submit both the GitHub repository URL and the public Render URL on OnQ.
+Before submitting, open the live app and try Next, Previous, and Final ranking. Change one count to -1 and apply the change. Check that the error message identifies the correct line, then fix the count and start again. Submit the GitHub repository link and the live Render link on OnQ.
 
 ## Author & AI Acknowledgment - Citations
 
-**Author:** Billy Wang, CISC 121.
+**Author Billy Wang**
 
 
 I used ChatGPT under the project’s Level 4 AI allowance to help plan the project, and additionally help with working through the Merge Sort logic. It also helped me design the interface so users could see which stops were being compared and why one moved first. Once the app was built, I used ChatGPT as a second test to see if the app was functional or not and run tests to verify the live app. The overall structure and problem solving was done by me as well the readme sections as required. 

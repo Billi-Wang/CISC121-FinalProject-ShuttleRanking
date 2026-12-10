@@ -42,9 +42,9 @@ With just one stop, there’s nothing to split or compare. The app went straight
 ## DEMO Pictures
 This is a test demo run that I did where I recorded the screenshots, basically, Mitchell Hall and Union Street both have 36 people waiting. Mitchell Hall was entered first, so it gets the extra shuttle.
 
-![The two tied stops before the comparison](screenshots/comparison.png)
-![Mitchell Hall placed first](screenshots/placement.png)
-![Final shuttle ranking](screenshots/ranking.png)
+![The two tied stops before the comparison](comparison.png)
+![Mitchell Hall placed first](placement.png)
+![Final shuttle ranking](ranking.png)
 
 ## Steps to Run
 

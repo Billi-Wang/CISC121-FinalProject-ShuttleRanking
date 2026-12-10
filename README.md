@@ -11,8 +11,11 @@ I wanted to be able to explain what happens when two stops have the same crowd. 
 ## Problem Breakdown & Computational Thinking
 
 Decomposition: I split the work into reading the stops, dividing the list, merging two ranked groups, and explaining the dispatch decision. In the code, I can read merge_sort to follow the splits and merge_groups to follow a single move
+
 Pattern recognition: Whether a half has two stops or six, I use the same splitting rule. When a group reaches one stop, I can return it immediately. During a merge I only compare the two front stops because each group is already in descending order.
+
 Abstraction: I represent each stop with two fields, name (text) and crowd (a whole number), and keep the stops in a list. I leave addresses and routes out because the dispatch rule only uses crowd size and entry order. The screen shows the two groups and the result taking shape.
+
 Algorithm design: I wanted to actually approach this by validating the input, run Merge Sort once, and save each decision. I show the comparison and the move on separate screens so the user has a chance to predict it. At the end I use the first stop in the ranked list to explain the recommendation.
 
 ```mermaid

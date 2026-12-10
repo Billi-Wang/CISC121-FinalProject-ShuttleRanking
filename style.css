@@ -35,3 +35,10 @@
   .board .ranks li { grid-template-columns: 1.6em minmax(0,1fr) 6em; gap: 6px; }
   .board .track { display: none; }
 }
+  .board .ticket span,
+.board .ticket b,
+.board .ticket small,
+.board .ranks strong,
+.board .ranks .people {
+  color: #152b34;
+}

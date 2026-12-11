@@ -88,7 +88,7 @@ In terms of testing, all 13 methods passed and the tests also used a standard py
 
 https://cisc121-finalproject-shuttleranking.onrender.com/
 
-Upload the extracted files and the screenshots folder to the top level of your GitHub repository. In Render, choose New → Web Service, connect your repository, and select Python. Set the build command to pip install -r requirements.txt and the start command to python app.py. The .python-version file sets Python to version 3.12.
+In Render, choose New → Web Service, connect your repository, and select Python. Set the build command to pip install -r requirements.txt and the start command to python app.py. The .python-version file sets Python to version 3.12.
 
 Before submitting, open the live app and try Next, Previous, and Final ranking. Change one count to -1 and apply the change. Check that the error message identifies the correct line, then fix the count and start again. Submit the GitHub repository link and the live Render link on OnQ.
 

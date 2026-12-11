@@ -88,7 +88,7 @@ In terms of testing, all 13 methods passed and the tests also used a standard py
 
 https://cisc121-finalproject-shuttleranking.onrender.com/
 
-In Render, choose New → Web Service, connect your repository, and select Python. Set the build command to pip install -r requirements.txt and the start command to python app.py. The .python-version file sets Python to version 3.12.
+In order to run this link, you need to in Render, choose New → Web Service, connect your repository, and select Python. Set the build command to pip install -r requirements.txt and the start command to python app.py. The .python-version file sets Python to version 3.12.
 
 Before submitting, open the live app and try Next, Previous, and Final ranking. Change one count to -1 and apply the change. Check that the error message identifies the correct line, then fix the count and start again. Submit the GitHub repository link and the live Render link on OnQ.
 
@@ -97,5 +97,5 @@ Before submitting, open the live app and try Next, Previous, and Final ranking. 
 **Author Billy Wang**
 
 
-I used ChatGPT under the project’s Level 4 AI allowance to help plan the project, and additionally help with working through the Merge Sort logic. It also helped me design the interface so users could see which stops were being compared and why one moved first. Once the app was built, I used ChatGPT as a second test to see if the app was functional or not and run tests to verify the live app. The overall structure and problem solving was done by me as well the readme sections as required. 
+I used ChatGPT under the project’s Level 4 AI allowance to help plan the project, and additionally help with working through the Merge Sort logic. It also helped me design the interface so users could see which stops were being compared and why one moved first. Once the app was built, I used ChatGPT as a second test to see if the app was functional or not and run tests to verify the live app. The overall structure and problem solving was done by me as well the readme sections as required. ChatGPT also helped with the flowchart structure and setting up instructions for MacOS or Linux
 I followed the CISC 121 project guidelines and used Gradio for the interface and Render to deploy the app.
